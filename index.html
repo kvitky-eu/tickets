@@ -172,7 +172,7 @@
 
     <div class="cta-title">Надіслати заповнені дані в месенджер:</div>
     
-    <a href="https://t.me" id="tgPersonalBtn" class="btn btn-tg">
+    <a href="tg://resolve?domain=kvitkyeu" id="tgPersonalBtn" class="btn btn-tg">
         <i class="fa-brands fa-telegram" style="font-size: 1.3rem;"></i>
         <span>Надіслати в особистий Telegram</span>
     </a>
@@ -208,7 +208,7 @@
         var tgMessage = "Вітаю! Бажаю залишити заявку на підбір рейсу:\n• Звідки: " + fromCity + "\n• Куди: " + toCity + "\n• Дата: " + cleanDate + "\n• Мій телефон: " + clientPhone;
         var viberMessage = "Рейс: " + fromCity + " - " + toCity + ". Дата: " + cleanDate + ". Тел: " + clientPhone;
 
-        document.getElementById('tgPersonalBtn').href = 'https://t.me?text=' + encodeURIComponent(tgMessage);
+        document.getElementById('tgPersonalBtn').href = 'tg://resolve?domain=kvitkyeu&text=' + encodeURIComponent(tgMessage);
         document.getElementById('viberPersonalBtn').href = 'viber://chat?number=%2B380995674703&draft=' + encodeURIComponent(viberMessage);
     }
     updateLinks();
